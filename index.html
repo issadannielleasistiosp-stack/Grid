@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:'Roboto',sans-serif;
+}
+
+
+
+.gallery-section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:100px 20px;
+
+
+    background-image: url('BG.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* BUO */
+.gallery-container{
+    width:100%;
+    max-width:1100px;
+}
+
+.gallery-header{
+    margin-bottom:40px;
+}
+
+.gallery-title{
+    font-size:3rem;
+    font-family:'Roboto',sans-serif;
+
+    color:rgb(255, 143, 205);
+    margin-bottom:20px;
+}
+
+.gallery-line{
+    width:100%;
+    height:1px;
+    background:rgb(255, 143, 205);
+}
+
+/* GRID */
+
+.gallery-grid{
+    margin-top:40px;
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+}
+
+.gallery-card{
+    overflow:hidden;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.gallery-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+
+    transition:.4s ease;
+    display:block;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.05);
+    filter:brightness(1.15);
+}
+
+/* malaking pic */
+.featured{
+    grid-column:span 2;
+}
+
+.featured img{
+    height:350px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="gallery-section">
+
+<div class="gallery-container">
+
+    <div class="gallery-header">
+
+        <h1 class="gallery-title">
+            Black Pink
+        </h1>
+
+        <div class="gallery-line"></div>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card featured">
+            <img src="1.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="2.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="3.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="4.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="5.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="6.jpg" alt="">
+        </div>
+
+        <div class="gallery-card">
+            <img src="7.jpg" alt="">
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+</body>
+</html>
